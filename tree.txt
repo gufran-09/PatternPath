@@ -1,0 +1,67 @@
+﻿SMART_INTERVIEW/
+├── src
+│   ├── app
+│   │   ├── bookmarks
+│   │   │   └── page.tsx
+│   │   ├── data-structures
+│   │   │   └── page.tsx
+│   │   ├── patterns
+│   │   │   └── page.tsx
+│   │   ├── practice
+│   │   │   └── page.tsx
+│   │   ├── problems
+│   │   │   ├── [id]
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── globals.css
+│   │   ├── layout.tsx
+│   │   ├── not-found.tsx
+│   │   └── page.tsx
+│   ├── components
+│   │   ├── ui
+│   │   │   ├── badge.tsx
+│   │   │   ├── breadcrumb.tsx
+│   │   │   ├── button.tsx
+│   │   │   ├── card.tsx
+│   │   │   ├── empty-state.tsx
+│   │   │   ├── filter-chip.tsx
+│   │   │   ├── input.tsx
+│   │   │   ├── progress-bar.tsx
+│   │   │   ├── skeleton.tsx
+│   │   │   └── stat-card.tsx
+│   │   ├── app-shell.tsx
+│   │   ├── dashboard-client.tsx
+│   │   ├── data-structures-client.tsx
+│   │   ├── patterns-explorer-client.tsx
+│   │   ├── practice-client.tsx
+│   │   ├── problem-detail-client.tsx
+│   │   ├── problems-explorer.tsx
+│   │   ├── status-badges.tsx
+│   │   ├── taxonomy-icons.tsx
+│   │   └── theme-provider.tsx
+│   ├── data
+│   │   └── catalog.json
+│   └── lib
+│       ├── catalog.ts
+│       ├── taxonomy.ts
+│       ├── types.ts
+│       ├── user-store.ts
+│       └── utils.ts
+├── tests
+│   └── catalog.test.ts
+├── .env.local
+├── .gitignore
+├── amplify.yml
+├── basic.json
+├── eslint.config.mjs
+├── next.config.ts
+├── next-env.d.ts
+├── package.json
+├── pnpm-lock.yaml
+├── pnpm-workspace.yaml
+├── postcss.config.mjs
+├── primary.json
+├── README.md
+├── tsconfig.json
+├── tsconfig.tsbuildinfo
+└── vitest.config.ts

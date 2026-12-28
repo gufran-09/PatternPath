@@ -1,0 +1,19 @@
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - corepack enable || npm install -g pnpm
+        - pnpm install --frozen-lockfile
+    build:
+      commands:
+        - env | grep -E '^(DATABASE_URL|PG_POOL_MAX|COGNITO_|AI_PROVIDER|GEMINI_|OPENAI_|CLASSIFICATION_|HIVE_|S3_)' >> .env.production || true
+        - pnpm build
+  artifacts:
+    baseDirectory: .next
+    files:
+      - "**/*"
+  cache:
+    paths:
+      - .next/cache/**/*
+      - node_modules/**/*
